@@ -1,0 +1,331 @@
+/* Fondo y tipografía */
+body {
+    margin: 0;
+    background-color: #000000;
+    color: white;
+    font-family: "Londrina Solid", sans-serif;
+}
+
+/* HEADER */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: black;
+    display: flex;
+    justify-content: space-between; /* separa los extremos */
+    align-items: center;
+    padding: 15px 30px;
+    transition: top 0.3s;
+    z-index: 1000;
+}
+
+/* Contenedor del logo + nombre */
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* espacio entre logo y nombre */
+}
+
+.logo-img {
+    width: 35px;
+    height: auto;
+}
+
+.page-name {
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: white;
+}
+
+/* Menú de navegación */
+.nav-menu a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* --- PORTADA --- */
+.portada {
+    background-color: #6a00ff;
+    background-image: url(Riggel\ con\ Queso\ Logo.png); 
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    border-radius: 30px;
+    padding: 100px;
+    margin: 20px;
+    max-height: 100px;
+}
+
+#Inicio{
+    font-family: "Londrina Solid", sans-serif;
+    font-size:35px;
+    text-align: center;
+    color: white;
+    margin: 0;
+    letter-spacing: -1px;
+    line-height: 1;
+    -webkit-text-stroke: 2px #5e17eb /* grosor y color del contorno */
+}
+
+
+/* FONDO CUADRICULADO SOBRE MI */
+.grid-bg {
+  background-color: #6a00ff;
+  background-image: url(Fondo\ Cuadriculado.png); 
+  background-position: center;
+  background-size: contain;
+  border-radius: 30px;
+  padding: 50px;
+  text-align: center;
+  margin: 20px;
+}
+
+h1{
+    font-size: 100px;
+    -webkit-text-stroke: 2px #5e17eb; /* grosor y color del contorno */
+    margin-top: 30px;
+    text-align: left;
+}
+
+/* FICHA PRINCIPAL */
+.ficha {
+    background-color: #2b003e;
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    gap: 20px;
+    max-width: 900px;
+    margin: auto;
+}
+.avatar {
+    text-align: center;
+    border-color: aliceblue;
+}
+.avatar img {
+    width: 150px;
+    border-radius: 10px;
+}
+.avatar h2 {
+    font-family: 'Impact', sans-serif;
+    font-size: 50px;
+}
+.texto {
+    flex: 1;
+    font-size: 30px;
+}
+
+/* CAJAS OVALES */
+.cajas {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+.caja {
+    background-color: #2b003e;
+    padding: 15px 25px;
+    border-radius: 30px;
+    max-width: 300px;
+    text-align: center;
+}
+.caja h4 {
+    margin: 0 0 10px;
+    font-size: 30px;
+}
+
+.caja p {
+ font-size: 20px;
+}
+
+/* FONDO CUADRICULADO ESTANTERIA VIRTUAL*/
+.EstanteriaVirtual { 
+  background-image: url("Fondo\ Cuadriculado.png");
+  background-size: cover;
+  background-position: center;
+  padding: 5%;
+  border-radius: 25px;
+  overflow: hidden;
+  margin: 25px auto;
+  width: 90%;
+  position: relative;
+}
+
+/* Carrusel */
+.carrusel h1 {
+  text-align: left;
+  font-size: 100px;
+  margin-top: -30px;
+  margin-bottom: 5px;
+}
+
+.carrusel p {
+  text-align: left;
+  font-size: 30px;
+  margin-top: 5px;
+  margin-bottom: 30px;
+}
+
+/* Envoltura para ocultar el overflow */
+.carrusel-wrapper {
+  overflow: hidden;
+  width: 100%;
+  position: relative;
+}
+
+/* Contenedor de los slides */
+.carrusel-contenedor {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+/* Cada item */
+.carrusel-item {
+  min-width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.carrusel-item img {
+  width: 75%;
+  border-radius: 15px;
+  display: block;
+}
+
+/* Botones */
+.carrusel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.5);
+  border: none;
+  color: white;
+  font-size: 2rem;
+  cursor: pointer;
+  padding: 10px 15px;
+  border-radius: 50%;
+  z-index: 10;
+}
+
+.prev {
+  left: 20px;
+}
+
+.next {
+  right: 20px;
+}
+
+.charla-tinta {
+  background-color: #6a00ff;
+  background-image: url("Fondo\ Cuadriculado.png");
+  background-size: 100%;
+  background-position: center;
+  border-radius: 30px;
+  padding: 50px;
+  width: 100%;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+/* Título y textos */
+.charla-tinta h1 {
+  font-size: 100px;
+  margin-top: 10px;
+  margin-bottom: -10px;
+  color: white;
+}
+
+.subtitulo{
+  text-align: left;
+  font-size: 30px;
+}
+.descripcion {
+  font-size: 20px;
+  color: white;
+  margin-bottom: 15px;
+}
+
+/* Formulario */
+.formulario {
+  background-color: #290d39;
+  padding: 30px;
+  border-radius: 25px;
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  color: white;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+/* Campos del formulario */
+.campo-flex {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+
+.campo-flex label {
+  flex: 1 1 100%;
+}
+
+input[type="text"],
+input[type="file"],
+textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 15px;
+  border: none;
+  background-color: #6b4ca1;
+  color: white;
+  font-size: 0.95em;
+  margin-top: 5px;
+  box-sizing: border-box;
+}
+
+textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+/* Botón de enviar */
+button {
+  background-color: #8c59aa;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1em;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #a172c4;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #000000;
+    padding: 20px;      
+    text-align: center;
+    -webkit-text-fill-color: white;
+    font-family: "Londrina Solid", sans-serif;
+    font-size: 1.2rem;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+.footer-nav {
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+}

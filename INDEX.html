@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riggel con Queso</title>
+    <!-- Favicon según modo de color -->
+    <link rel="icon" href="image.png" type="image/png" media="(prefers-color-scheme: light)">
+    <link rel="icon" href="Riggel con Queso Logo.png" type="image/png" media="(prefers-color-scheme: dark)">
+
+    <link href="https://fonts.googleapis.com/css2?family=Londrina+Solid:wght@900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="ESTILOS.CSS">
+
+  <style>
+    body {
+      background-color: black;
+      color: white;
+    }
+  </style>
+</head>
+<header id="header">
+  <div class="header-left">
+    <img src="Riggel con Queso Logo.png" alt="Logo" class="logo-img">
+    <span class="page-name">RIGGEL CON QUESO</span>
+  </div>
+
+  <nav class="nav-menu">
+    <a href="#portada">INICIO</a>
+    <a href="#EstanteriaVirtual">ESTANTERÍA VIRTUAL</a>
+    <a href="#charla-tinta">CHARLA Y TINTA</a>
+    <a href="#contacto">ENCUÉNTRANOS EN:</a>
+  </nav>
+</header>
+
+
+<body>
+
+  
+<!-- Portada -->
+    <section id="portada" class="portada">
+        <div class="portada-contenido">
+            <h1 id="Inicio"> 
+              <strong>
+                LAS AVENTURAS DE UNA CHICA MIOPE,
+                ASTIGMÁTICA Y CON DISLEXIA
+                QUE DECIDIÓ ESCRIBIR DE TODOS MODOS 
+              </strong>
+            </h1>
+        </div>
+    </section>
+
+    <!-- SECCIÓN SOBRE MÍ -->
+    <section class="sobre-mi">
+        <div class="grid-bg">
+          <h1>SOMBRE MI</h1>
+            <div class="ficha">
+                <div class="avatar">
+                    <img src="Pixel Abby.png" alt="Avatar Abby">
+                    <h2>ABBY</h2>
+                </div>
+                <div class="texto">
+                    <h3>¡Hola!</h3>
+                    <p>
+                        Soy una persona que escribe con más emoción que técnica, más ganas que método y más ideas que tiempo.
+                        ¿Prometo calidad? No. ¿Prometo esfuerzo? Absolutamente.
+                    </p>
+                    <p>
+                        Actualizo lento. Nivel: puedes plantar una lechuga, verla crecer, marchitarse, reencarnar como compost y todavía no habrá salido el siguiente capítulo.
+                        Pero si decides quedarte por aquí, te prometo algo hecho con cariño y muchas ganas de que valga la pena la espera.
+                    </p>
+                </div>
+            </div>
+
+            <!-- CAJAS OVALES -->
+            <div class="cajas">
+                <div class="caja">
+                    <h4>DELIRIO CREATIVO</h4>
+                    <p>Gana +5 de inspiración al ver una escena aleatoria de tiktok o buen soundtrack</p>
+                </div>
+                <div class="caja">
+                    <h4>ACTUALIZACIÓN FANTASMA</h4>
+                    <p>Te hace pensar que está escribiendo, pero solo organizo los documentos por color</p>
+                </div>
+                <div class="caja">
+                    <h4>COMPROMISO TARDÍO</h4>
+                    <p>Promete continuar. Eventualmente. Algún día. Tal vez.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- ESTANTERIA VIRTUAL -->
+<section id="EstanteriaVirtual" class="EstanteriaVirtual">
+  <div class="carrusel">
+    <h1>ESTANTERÍA VIRTUAL</h1>
+    <p>(Haz click y disfruta la lectura)</p>
+
+    <div class="carrusel-contenedor">
+      <div class="carrusel-item">
+        <a href="https://archiveofourown.org/works/30652973" target="_blank">
+          <img src="3.png" alt="Imagen 1">
+        </a>
+      </div>
+      <div class="carrusel-item">
+        <a href="https://archiveofourown.org/works/10057010" target="_blank">
+          <img src="4.png" alt="Imagen 2">
+        </a>
+      </div>
+      <div class="carrusel-item">
+        <a href="https://archiveofourown.org/works/1242589" target="_blank">
+          <img src="5.png" alt="Imagen 3">
+        </a>
+      </div>
+      <div class="carrusel-item">
+        <a href="https://archiveofourown.org/works/38572341" target="_blank">
+          <img src="6.png" alt="Imagen 4">
+        </a>
+      </div>
+    </div>
+
+    <!-- Botones -->
+    <button class="carrusel-btn prev">❮</button>
+    <button class="carrusel-btn next">❯</button>
+  </div>
+</section>
+
+
+<!-- CHARLA Y TINTA -->
+<section id="charla-tinta" class="charla-tinta">
+
+  <h1 id="charla-tinta-titulo">CHARLA Y TINTA</h1>
+  <p class="subtitulo">¡LA TINTA SE ENRIQUECE CONVERSANDO!</p>
+  <p class="descripcion">
+    ¿Tienes algo que decir? ¿Un comentario, una crítica, una idea loca o simplemente quieres compartir algo? 
+    ¡Este es el lugar! Aquí puedes dejar tu mensaje y, si lo deseas, adjuntar un archivo.
+  </p>
+
+  <form action="mailto:abbyg9812@gmail.com" method="POST" enctype="multipart/form-data" class="formulario">
+    <div class="campo-flex">
+      <label for="nombre">¿Quién escribe? <span class="info">(Utiliza tu seudónimo de plataforma)</span></label>
+      <input type="text" id="nombre" name="nombre" placeholder="Tu seudónimo..." required>
+
+      <label for="archivo">Seleccionar archivo</label>
+      <input type="file" id="archivo" name="archivo">
+    </div>
+
+    <label for="mensaje">Escribe un mensaje</label>
+    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+
+    <button type="submit">Enviar</button>
+  </form>
+
+</section>
+
+<!--FOOTER-->
+    <footer id="contacto" class="footer">
+        <div class="footer-contenido">
+    <nav class="footer-nav">
+        <a href="Portada">tiktok</a>
+        <a href="ESTANTERIA VIRTUAL">Ao3:Riggel</a>
+        <a href="CHARLA Y TINTA">Wattpad:Queso_Panela</a>
+        <a href="CONTACTO">FicBookNet: MDkanzaki</a>
+    </nav>
+
+    <script src="JAVA.JS"></script>
+</body>
+
+</html>
